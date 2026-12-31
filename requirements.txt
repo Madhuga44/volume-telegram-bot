@@ -1,0 +1,4 @@
+requests
+python-telegram-bot
+google-auth
+google-api-python-client
